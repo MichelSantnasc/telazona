@@ -6,11 +6,11 @@
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="Cole links de lives do YouTube, da Twitch e da Kick e assista a várias ao mesmo tempo, com até 2 chats abertos." />
 <meta name="theme-color" content="#06070d" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23120d2e'/%3E%3Crect x='9' y='9' width='20' height='20' rx='6' fill='%23ddd6fe'/%3E%3Crect x='35' y='9' width='20' height='20' rx='6' fill='%237c6cf0'/%3E%3Crect x='9' y='35' width='20' height='20' rx='6' fill='%234f46c8'/%3E%3Crect x='35' y='35' width='20' height='20' rx='6' fill='%2338bdf8'/%3E%3Ccircle cx='52' cy='12' r='7' fill='%23ff3b30' stroke='%23120d2e' stroke-width='3'/%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23120d2e%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23c4b5fd%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%237c3aed%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2338bdf8%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%2225%22%20height%3D%2225%22%20rx%3D%228%22%20fill%3D%22%23ddd6fe%22/%3E%3Crect%20x%3D%225%22%20y%3D%2234%22%20width%3D%2225%22%20height%3D%2225%22%20rx%3D%228%22%20fill%3D%22%237c6cf0%22/%3E%3Crect%20x%3D%2234%22%20y%3D%2234%22%20width%3D%2225%22%20height%3D%2225%22%20rx%3D%228%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%2246.5%22%20cy%3D%2217.5%22%20r%3D%2215%22%20fill%3D%22%23ff3b30%22%20opacity%3D%22.22%22/%3E%3Ccircle%20cx%3D%2246.5%22%20cy%3D%2217.5%22%20r%3D%2210.5%22%20fill%3D%22%23ff3b30%22/%3E%3Ccircle%20cx%3D%2246.5%22%20cy%3D%2217.5%22%20r%3D%223.6%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E" />
 <title>TelaZona | Multiview de Lives YouTube, Twitch e Kick</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@700&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
 <style>
   :root{
     --bg:#06070d; --bg2:#0a0c16; --panel:#10121e; --panel2:#171a2b;
@@ -52,13 +52,13 @@
   body.clean #topbar{display:none}
   .brand{display:flex;align-items:center;gap:7px;user-select:none;flex:none}
   .brand .mark{
-    width:26px;height:26px;border-radius:8px;display:grid;place-items:center;flex:none;
+    width:30px;height:30px;border-radius:8px;display:grid;place-items:center;flex:none;
     background:linear-gradient(145deg,#2a1b57,#120d2e 70%);border:1px solid rgba(183,166,255,.55);
     box-shadow:0 4px 16px rgba(124,58,237,.3),inset 0 1px 0 rgba(255,255,255,.18);
   }
-  .brand .mark svg{width:16px;height:16px;display:block}
+  .brand .mark svg{width:22px;height:22px;display:block}
   .brand-text{display:flex;align-items:center;gap:6px}
-  .brand .word{font-family:"Sora",sans-serif;font-weight:800;letter-spacing:.07em;font-size:14px;white-space:nowrap}
+  .brand .word{font-family:"Silkscreen",sans-serif;font-weight:700;letter-spacing:0;font-size:18px;line-height:1;white-space:nowrap}
   .brand .word span{
     background:linear-gradient(92deg,#c4b5fd,#818cf8 55%,#38bdf8);
     -webkit-background-clip:text;background-clip:text;color:transparent;
@@ -78,6 +78,30 @@
   body:not(.has-lives) .live-count,
   body:not(.has-lives) #addZone,
   body:not(.has-lives) .actions{display:none}
+
+
+  /* ---------- Logo definitiva no card central ---------- */
+  .hero-logo{
+    width:84px;height:84px;margin:2px auto 8px;border-radius:22px;display:grid;place-items:center;
+    background:linear-gradient(145deg,#2a1b57,#120d2e 72%);border:1px solid rgba(183,166,255,.55);
+    box-shadow:0 14px 38px rgba(124,58,237,.38),inset 0 1px 0 rgba(255,255,255,.18);
+  }
+  .hero-logo svg{width:62px;height:62px;display:block}
+  @media (max-width:860px){
+    .hero-logo{width:76px;height:76px;border-radius:20px}
+    .hero-logo svg{width:56px;height:56px}
+  }
+
+  /* ---------- Nome TELAZONA: Silkscreen, tudo junto ----------
+     TELA em branco + ZONA em gradiente, sem espaço entre elas. */
+  .beam-card .hero-word{
+    margin:2px 0 10px;color:var(--text);font-family:"Silkscreen",sans-serif;font-weight:700;
+    letter-spacing:0;font-size:clamp(36px,9vw,58px);line-height:1.1;white-space:nowrap;
+  }
+  .hero-word span{
+    background:linear-gradient(92deg,#c4b5fd,#818cf8 55%,#38bdf8);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
 
   /* ---------- Adicionar: pílula pequena que expande ---------- */
   #addZone{flex:1;min-width:0;display:flex;align-items:center;justify-content:center}
@@ -509,9 +533,9 @@
       border-bottom:1px solid rgba(255,255,255,.06);
     }
     .brand{gap:6px}
-    .brand .mark{width:28px;height:28px}
-    .brand .mark svg{width:17px;height:17px}
-    .brand .word{font-size:13px}
+    .brand .mark{width:29px;height:29px}
+    .brand .mark svg{width:21px;height:21px}
+    .brand .word{font-size:16px}
     .live-count{font-size:11.5px}
     #addPill{min-height:34px;padding:0 11px;font-size:13.5px}
     .act{width:34px;min-height:34px}
@@ -668,16 +692,20 @@
 <header id="topbar">
   <div class="brand" aria-label="TelaZona">
     <span class="mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <rect x="2.5" y="2.5" width="8.6" height="8.6" rx="2.4" fill="#ddd6fe"/>
-        <rect x="12.9" y="2.5" width="8.6" height="8.6" rx="2.4" fill="#7c6cf0"/>
-        <rect x="2.5" y="12.9" width="8.6" height="8.6" rx="2.4" fill="#4f46c8"/>
-        <rect x="12.9" y="12.9" width="8.6" height="8.6" rx="2.4" fill="#38bdf8" opacity=".75"/>
-        <circle cx="19.4" cy="4.6" r="2.5" fill="#ff3b30" stroke="#171233" stroke-width="1.3"/>
+      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <defs><linearGradient id="lg-mark" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#c4b5fd"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#38bdf8"/>
+        </linearGradient></defs>
+        <rect x="5" y="5" width="25" height="25" rx="8" fill="#ddd6fe"/>
+        <rect x="5" y="34" width="25" height="25" rx="8" fill="#7c6cf0"/>
+        <rect x="34" y="34" width="25" height="25" rx="8" fill="url(#lg-mark)"/>
+        <circle cx="46.5" cy="17.5" r="15" fill="#ff3b30" opacity=".22"/>
+        <circle cx="46.5" cy="17.5" r="10.5" fill="#ff3b30"/>
+        <circle cx="46.5" cy="17.5" r="3.6" fill="#fff"/>
       </svg>
     </span>
     <span class="brand-text">
-      <span class="word">TELA <span>ZONA</span></span>
+      <span class="word">TELA<span>ZONA</span></span>
       <span class="live-count" id="liveCount" aria-live="polite"><i class="dot" aria-hidden="true"></i><span id="liveCountText">0 lives</span></span>
     </span>
   </div>
@@ -773,6 +801,20 @@
     <div id="empty">
       <div class="beam-wrap">
         <div class="beam-card">
+          <div class="hero-logo" aria-hidden="true">
+            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <defs><linearGradient id="lg-hero" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#c4b5fd"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#38bdf8"/>
+              </linearGradient></defs>
+              <rect x="5" y="5" width="25" height="25" rx="8" fill="#ddd6fe"/>
+              <rect x="5" y="34" width="25" height="25" rx="8" fill="#7c6cf0"/>
+              <rect x="34" y="34" width="25" height="25" rx="8" fill="url(#lg-hero)"/>
+              <circle cx="46.5" cy="17.5" r="15" fill="#ff3b30" opacity=".22"/>
+              <circle cx="46.5" cy="17.5" r="10.5" fill="#ff3b30"/>
+              <circle cx="46.5" cy="17.5" r="3.6" fill="#fff"/>
+            </svg>
+          </div>
+          <p class="hero-word" aria-hidden="true">TELA<span>ZONA</span></p>
           <h1>Todas as suas lives.<br /><b>Uma tela só.</b></h1>
           <p>Cole o link de uma live do YouTube, da Twitch ou da Kick e ela entra na grade na hora. Dá pra colar vários links de uma vez — e abrir até 2 chats ao lado.</p>
           <form class="add-form" id="emptyAddForm" autocomplete="off">
@@ -870,6 +912,8 @@
 </button>
 <div id="dropHint" class="hidden">Solte pra adicionar a live</div>
 <div id="toast" role="status" aria-live="polite"></div>
+
+
 
 <script>
 (function(){
@@ -2078,5 +2122,7 @@
   restore();
 })();
 </script>
+
+
 </body>
 </html>
